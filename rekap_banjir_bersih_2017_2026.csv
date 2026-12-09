@@ -1,0 +1,285 @@
+no,tanggal_banjir,tahun,desa,kecamatan,kabupaten,jam,tinggi_banjir_m,lat,lon,masuk_label_model
+1,2/26/2017,2017,Bojong,Majalaya,Kabupaten Bandung,16,0.6,,,TRUE
+2,2/26/2017,2017,Tanggulun,Ibun,Kabupaten Bandung,16.3,0.8,,,TRUE
+3,2/26/2017,2017,Majasetra,Majalaya,Kabupaten Bandung,16,1.5,,,TRUE
+4,2/28/2017,2017,Sukamaju,Majalaya,Kabupaten Bandung,16.3,1,,,TRUE
+5,2/28/2017,2017,Majalaya,Majalaya,Kabupaten Bandung,16.3,1.5,,,TRUE
+6,3/1/2017,2017,Bojongsoang,Bojongsoang,Kabupaten Bandung,15.3,0.6,,,TRUE
+7,3/3/2017,2017,Cibadak,Astananyar,Kabupaten Bandung,16,0.7,,,TRUE
+8,3/2/2017,2017,Bojong,Majalaya,Kabupaten Bandung,18.15,0.9,,,TRUE
+9,3/7/2017,2017,Biru,Majalaya,Kabupaten Bandung,16.1,0.4,,,TRUE
+10,3/7/2017,2017,Bojongmanggu,Banjaran,Kabupaten Bandung,16,0.6,,,TRUE
+11,3/8/2017,2017,Andir,Baleendah,Kabupaten Bandung,6,2.2,,,TRUE
+12,3/8/2017,2017,Baleendah,Baleendah,Kabupaten Bandung,6,1.5,,,TRUE
+13,3/8/2017,2017,Bojongsari,Bojongsoang,Kabupaten Bandung,6,1,,,TRUE
+14,3/8/2017,2017,Bojongsoang,Bojongsoang,Kabupaten Bandung,6,1.5,,,TRUE
+15,3/8/2017,2017,Cangkuang,Dayeuhkolot,Kabupaten Bandung,6,0.7,,,TRUE
+16,3/7/2017,2017,Citeureup,Dayeuhkolot,Kabupaten Bandung,16,0.6,,,TRUE
+17,3/8/2017,2017,Citeureup,Dayeuhkolot,Kabupaten Bandung,6,2.1,,,TRUE
+18,3/8/2017,2017,Dayeuhkolot,Dayeuhkolot,Kabupaten Bandung,6,2,,,TRUE
+19,3/8/2017,2017,Pasawahan,Dayeuhkolot,Kabupaten Bandung,6,1.2,,,TRUE
+20,3/19/2017,2017,Linggar,Rancaekek,Kabupaten Bandung,19,1,,,TRUE
+21,11/9/2017,2017,Baleendah,Rancaekek,Kabupaten Bandung,15.3,1.5,,,TRUE
+22,11/10/2017,2017,Dayeuhkolot,Dayeuhkolot,Kabupaten Bandung,7.1,1,,,TRUE
+23,11/22/2017,2017,Andir,Baleendah,Kabupaten Bandung,8,2,,,TRUE
+24,11/22/2017,2017,Andir,Baleendah,Kabupaten Bandung,7,2.2,,,TRUE
+25,11/23/2017,2017,Citeureup,Dayeuhkolot,Kabupaten Bandung,6,1.7,,,TRUE
+26,11/21/2017,2017,Rancaekek,Rancaekek,Kabupaten Bandung,16,1,,,TRUE
+27,11/28/2017,2017,Cijagra,Cijagra,Kabupaten Bandung,7,1.5,,,TRUE
+28,11/28/2017,2017,Kamasan,Banjaran,Kabupaten Bandung,7,0.6,,,TRUE
+29,11/16/2017,2017,Buahbatu,Bojongsoang,Kabupaten Bandung,16.3,0.5,,,TRUE
+30,11/17/2017,2017,Tegalluar,Bojongsoang,Kabupaten Bandung,6.3,0.6,,,TRUE
+31,11/22/2017,2017,Tegalluar,Bojongsoang,Kabupaten Bandung,7.3,1.1,,,TRUE
+32,11/16/2017,2017,Citeureup,Dayeuhkolot,Kabupaten Bandung,16,2.1,,,TRUE
+33,2/23/2018,2018,Rancabolang,Gedebage,Kabupaten Bandung,9.15,0.6,,,TRUE
+34,2/20/2018,2018,Andir,Baleendah,Kabupaten Bandung,8,2,,,TRUE
+35,2/20/2018,2018,Jatihandap,Mandalajati,Kabupaten Bandung,16.2,0.8,,,TRUE
+36,3/5/2018,2018,Dayeuhkolot,Dayeuhkolot,Kabupaten Bandung,5.1,1.5,,,TRUE
+37,2/23/2018,2018,Andir,Baleendah,Kabupaten Bandung,7.3,2.1,,,TRUE
+38,2/23/2018,2018,Dayeuhkolot,Dayeuhkolot,Kabupaten Bandung,7.1,1.4,,,TRUE
+39,2/26/2018,2018,Majasetra,Dayeuhkolot,Kabupaten Bandung,9.15,1.1,,,TRUE
+40,2/23/2018,2018,Tegalluar,Bojongsoang,Kabupaten Bandung,16,0.6,,,TRUE
+41,3/8/2018,2018,Cisaranten,Arcamanik,Kabupaten Bandung,19.3,0.8,,,TRUE
+42,3/20/2018,2018,Gedebage,Gedebage,Kabupaten Bandung,16.45,0.4,,,TRUE
+43,3/20/2018,2018,Jatihandap,Mandalajati,Kabupaten Bandung,16.2,0.8,,,TRUE
+44,3/8/2018,2018,Gedebage,Gedebage,Kabupaten Bandung,18,0.6,,,TRUE
+45,3/8/2018,2018,Sukamiskin,Arcamanik,Kabupaten Bandung,19.3,0.8,,,TRUE
+46,3/5/2018,2018,Dayeuhkolot,Dayeuhkolot,Kabupaten Bandung,5.1,1.5,,,TRUE
+47,3/8/2018,2018,Rancabolang,Gedebage,Kabupaten Bandung,18.15,0.6,,,TRUE
+48,12/15/2018,2018,Cigondewah Hilir,Margaasih,Kabupaten Bandung,16,0.9,,,TRUE
+49,12/15/2018,2018,Cigondewah Hilir,Margaasih,Kabupaten Bandung,9.15,1.5,,,TRUE
+50,12/16/2020,2020,Mangunarga,Cimanggung,Kabupaten Bandung,14.3,0.5,,,TRUE
+51,12/23/2020,2020,Cibadak,Astana Anyar,Kabupaten Bandung,17,0,,,TRUE
+52,12/24/2020,2020,Cipaganti,Coblong,Kabupaten Bandung,17,0,,,TRUE
+53,12/24/2020,2020,Pajajaran,Cicendo,Kabupaten Bandung,17,1,,,TRUE
+54,12/24/2020,2020,Andir,Baleendah,Kabupaten Bandung,17,1.5,,,TRUE
+55,12/24/2020,2020,Cigondewah Hilir,Margaasih,Kabupaten Bandung,20.15,0,,,TRUE
+56,12/25/2020,2020,Rancaekek Kulon,Rancaekek,Kabupaten Bandung,65.15,0,,,TRUE
+57,11/10/2021,2021,Rancamalang,Margaasih,Kabupaten Bandung,15,1.2,-6.93383,107.548328,TRUE
+58,11/10/2021,2021,Panyadap,Solokan Jeruk,Kabupaten Bandung,17,1,-7.02723,107.769058,TRUE
+59,11/24/2021,2021,Banyusari,Katapang,Kabupaten Bandung,14,0.5,-7.01242,107.5556,TRUE
+60,11/25/2021,2021,Cileunyi Wetan,Cileunyi,Kabupaten Bandung,22,0.5,-6.96326,107.743831,TRUE
+61,12/10/2021,2021,Bojong,Majalaya,Kabupaten Bandung,16,0.3,-7.0272,107.7709,TRUE
+62,11/17/2021,2021,Ciluluk,Cikancung,Kabupaten Bandung,23,0.5,-7.0121,107.798256,TRUE
+63,11/29/2021,2021,Kopo,Bojongloa Kaler,Kota Bandung,16,1,-6.94139,107.591389,TRUE
+64,11/7/2021,2021,Majalaya,Majalaya,Kabupaten Bandung,15,2,-7.05172,107.759506,TRUE
+65,12/1/2021,2021,Sangiang,Rancaekek,Kabupaten Bandung,17,0.7,-6.99877,107.793075,TRUE
+66,11/17/2021,2021,Bojong,Majalaya,Kabupaten Bandung,17,0.25,-7.03089,107.774531,TRUE
+67,12/10/2021,2021,Cileunyi Wetan,Cileunyi,Kabupaten Bandung,16,0.4,-6.96326,107.743831,TRUE
+68,12/24/2021,2021,Sayang,Jatinangor,Kabupaten Bandung,17,1.5,-6.94344,107.758888,TRUE
+69,11/26/2021,2021,Cisaranten Kulon,Arcamanik,Kabupaten Bandung,15,0.25,-6.92863,107.676935,TRUE
+70,11/15/2021,2021,Rancaekek Kulon,Rancaekek,Kabupaten Bandung,19,0.8,-6.96213,107.748631,TRUE
+71,12/23/2021,2021,Banjarsari,Pangalengan,Kabupaten Bandung,15,0.6,-7.21135,107.596131,TRUE
+72,11/25/2021,2021,Cileunyi Wetan,Cileunyi,Kabupaten Bandung,22,0.5,-6.9633,107.7441,TRUE
+73,12/23/2021,2021,Cibiana,Pangalengan,Kabupaten Bandung,16,0.4,-7.12814,107.556297,TRUE
+74,12/1/2021,2021,Rancakuya,Rancaekek,Kabupaten Bandung,17,0.7,-6.99877,107.793075,TRUE
+75,1/9/2021,2021,Rancaekek Kulon,Bojongloa,Kabupaten Bandung,17.15,1,,,TRUE
+76,1/9/2021,2021,Mangunarga,Cimanggung,Kabupaten Bandung,17,0.5,,,TRUE
+77,1/9/2021,2021,Cihanjuang,Cimanggung,Kabupaten Bandung,15.21,0,,,TRUE
+78,1/12/2021,2021,Sayang,Jatinangor,Kabupaten Bandung,16.3,0,,,TRUE
+79,1/12/2021,2021,Panenjoan,Cicalengka,Kabupaten Bandung,17.38,2,,,TRUE
+80,11/2/2021,2021,Andir,Dayeuhkolot,Kabupaten Bandung,17.44,1,,,TRUE
+81,11/2/2021,2021,Andir,Dayeuhkolot,Kabupaten Bandung,19,1,,,TRUE
+82,11/2/2021,2021,Sukaraja,Cicendo,Kota Bandung,17,0,,,TRUE
+83,11/2/2021,2021,Cigadung,Cibeunying kaler,Kota Bandung,13,0,,,TRUE
+84,11/6/2021,2021,Neglawangi,Kertasari,Kabupaten Bandung,16.45,2,,,TRUE
+85,11/6/2021,2021,Cikande,Saguling,Kabupaten Bandung,16,0,,,TRUE
+86,11/10/2021,2021,Cigadung,Cibeunying kaler,Kota Bandung,0,0,,,TRUE
+87,11/25/2021,2021,Cileunyi Wetan,Cileunyi,Kabupaten Bandung,22,0.5,,,TRUE
+88,11/26/2021,2021,Cisaranten Kulon,Arcamanik,Kota Bandung,15,0.25,,,TRUE
+89,11/29/2021,2021,Kopo,Bojongloa Kaler,Kabupaten Bandung,16,1,,,TRUE
+90,12/1/2021,2021,Rancakuya,Rancaekek,Kabupaten Bandung,17.3,0.7,,,TRUE
+91,12/10/2021,2021,Cileunyi Wetan,Cileunyi,Kabupaten Bandung,16,0.4,,,TRUE
+92,11/7/2021,2021,Majalaya,Majalaya,Kabupaten Bandung,15,2,,,TRUE
+93,4/19/2022,2022,Rancaekek,Rancaekek,Kabupaten Bandung,19,1.5,-6.95901,107.757486,TRUE
+94,10/7/2022,2022,Dayeuhkolot,Dayeuhkolot,Kabupaten Bandung,19,0.5,-6.9738,107.6175,TRUE
+95,12/18/2022,2022,Panyadap,Solokan Jeruk,Kabupaten Bandung,17,0.4,,,TRUE
+96,5/2/2022,2022,Margahayu Selatan,Margahayu,Kabupaten Bandung,20,0.8,-6.97336,107.572611,TRUE
+97,12/2/2022,2022,Citeureup,Dayeuhkolot,Kabupaten Bandung,19,1,-6.99107,107.629886,TRUE
+98,6/6/2022,2022,Ciwidey,Ciwidey,Kabupaten Bandung,16,0.6,-7.10387,107.467834,TRUE
+99,10/7/2022,2022,Citeureup,Dayeuhkolot,Kabupaten Bandung,19,0.8,-6.98903,107.630667,TRUE
+100,11/29/2022,2022,Dayeuhkolot,Dayeuhkolot,Kabupaten Bandung,17,1.1,-6.9738,107.6175,TRUE
+101,12/2/2022,2022,Bojongsoang,Bojongsoang,Kabupaten Bandung,19,1.2,-6.98844,107.6325,TRUE
+102,12/17/2022,2022,Bojongsoang,Bojongsoang,Kabupaten Bandung,23,0.9,,,TRUE
+103,10/18/2022,2022,Bojongsoang,Bojongsoang,Kabupaten Bandung,20,0.6,-7.03372,107.591639,TRUE
+104,12/2/2022,2022,Bumiwangi,Ciparay,Kabupaten Bandung,18,1.2,-7.0357,107.69693,TRUE
+105,6/20/2022,2022,Sukaraja,Cicendo,Kota Bandung,16,3,-6.89314,107.558839,TRUE
+106,7/16/2022,2022,Dayeuhkolot,Dayeuhkolot,Kabupaten Bandung,5,0.7,-6.9821,107.630667,TRUE
+107,8/15/2022,2022,Mekar Mulya,Panyileukan,Kabupaten Bandung,19,0.5,-6.93608,107.698514,TRUE
+108,4/18/2022,2022,Andir,Baleendah,Kabupaten Bandung,14,1,-6.9858,107.6196,TRUE
+109,4/23/2022,2022,Tarajusari,Banjaran,Kabupaten Bandung,3,1,-7.03507,107.590753,TRUE
+111,10/4/2022,2022,Cibadak,Astanaanyar,Kota Bandung,14,0.3,-6.92299,107.595614,TRUE
+112,4/19/2022,2022,Bojongsoang,Bojongsoang,Kabupaten Bandung,10,1.4,-6.9858,107.6196,TRUE
+113,10/7/2022,2022,Bojongsoang,Bojongsoang,Kabupaten Bandung,19,0.8,-6.98885,107.631797,TRUE
+114,4/16/2022,2022,Dayeuhkolot,Dayeuhkolot,Kabupaten Bandung,18,1,-6.9858,108.071944,TRUE
+115,10/15/2022,2022,Sindanglaya,Cipanas,Kabupaten Bandung,18,0.4,-6.7248,107.038017,TRUE
+116,2/13/2022,2022,Margamukti,Pangalengan,Kabupaten Bandung,16,0.4,-7.19,107.607964,TRUE
+117,7/16/2022,2022,Bojongsoang,Bojongsoang,Kabupaten Bandung,6,1.5,-6.98938,107.632428,TRUE
+119,4/19/2022,2022,Dayeuhkolot,Dayeuhkolot,Kabupaten Bandung,21,1,-6.98142,107.619444,TRUE
+120,10/8/2022,2022,Andir,Dayeuhkolot,Kabupaten Bandung,18,0.3,-6.98992,107.623752,TRUE
+121,4/24/2022,2022,Bojongsoang,Bojongsoang,Kabupaten Bandung,12,1.4,-6.9858,107.6197,TRUE
+122,4/23/2022,2022,Bojongsoang,Bojongsoang,Kabupaten Bandung,11,1.4,-6.9858,107.6197,TRUE
+123,2/20/2022,2022,Cipadung Kidul,Panyileukan,Kota Bandung,16,0.1,-6.94588,107.714708,TRUE
+124,5/17/2022,2022,Pasawahan,Dayeuhkolot,Kabupaten Bandung,17,0.4,-6.97385,107.617555,TRUE
+125,11/17/2022,2022,Cisurupan,Cimanggung,Kabupaten Bandung,16,0.6,-6.95081,107.804417,TRUE
+126,7/16/2022,2022,Citeureup,Dayeuhkolot,Kabupaten Bandung,6,0.5,-6.98903,107.630667,TRUE
+127,4/19/2022,2022,Bojongsoang,Bojongsoang,Kabupaten Bandung,14,1,,,TRUE
+128,11/2/2022,2022,Padaulun,Majalaya,Kabupaten Bandung,16,1,-7.0431,107.731,TRUE
+129,4/24/2022,2022,Pakutandang,Ciparay,Kabupaten Bandung,14,1,-7.04189,107.619444,TRUE
+130,9/6/2022,2022,Cisalak,Cibeber,Kabupaten Bandung,23,0.7,-6.94522,107.11561,TRUE
+131,6/14/2022,2022,Tenjolaya,Pasirjambu,Kabupaten Bandung,20,0.2,-7.10344,107.467889,TRUE
+132,4/23/2022,2022,Pakutandang,Ciparay,Kabupaten Bandung,13,1,-7.04189,107.619444,TRUE
+133,6/12/2022,2022,Gunung Halu,Gunung Halu,Kabupaten Bandung,17,0.6,-7.02583,107.312216,TRUE
+134,11/17/2022,2022,Naringgul,Cimanggung,Kabupaten Bandung,16.17,0.3,,,TRUE
+135,12/18/2022,2022,Panyadap,Solokan Jeruk,Kabupaten Bandung,17,0.4,-7.02659,107.768662,TRUE
+136,12/17/2022,2022,Bojongsoang,Bojongsoang,Kabupaten Bandung,23.4,0.9,-6.9738,107.6175,TRUE
+137,3/24/2023,2023,Citeureup,Dayeuhkolot,Kabupaten Bandung,0,0.8,-6.98841,107.63248,TRUE
+138,5/6/2023,2023,Bojongsoang,Bojongsoang,Kabupaten Bandung,6,0.3,,,TRUE
+139,5/1/2023,2023,Bojongsoang,Bojongsoang,Kabupaten Bandung,9,0.9,,,TRUE
+140,3/25/2023,2023,Bojongsoang,Bojongsoang,Kabupaten Bandung,0,1.1,-6.98764,107.631719,TRUE
+141,5/1/2023,2023,Majalaya,Majalaya,Kabupaten Bandung,2,0.7,,,TRUE
+142,5/7/2023,2023,Panyadap,Solokan Jeruk,Kabupaten Bandung,18,0.1,,,TRUE
+143,4/26/2023,2023,Dayeuhkolot,Dayeuhkolot,Kabupaten Bandung,18,1,,,TRUE
+144,3/23/2023,2023,Majalaya,Majalaya,Kabupaten Bandung,6,0.7,,,TRUE
+145,3/23/2023,2023,Andir,Dayeuhkolot,Kabupaten Bandung,9,0.7,-6.99113,107.62297,TRUE
+146,4/6/2023,2023,Majalaya,Majalaya,Kabupaten Bandung,18,0.8,,,TRUE
+147,3/23/2023,2023,Banjaran Wetan,Banjaran,Kabupaten Bandung,8,1.5,-7.04487,107.59086,TRUE
+148,5/4/2023,2023,Bojongsoang,Bojongsoang,Kabupaten Bandung,6,0.9,,,TRUE
+149,4/26/2023,2023,Bojongsoang,Bojongsoang,Kabupaten Bandung,20,1.1,,,TRUE
+150,3/23/2023,2023,Andir,Dayeuhkolot,Kabupaten Bandung,9.45,0.7,,,TRUE
+151,3/23/2023,2023,Banjaran Wetan,Banjaran,Kabupaten Bandung,8.2,1.5,,,TRUE
+152,3/23/2023,2023,Majalaya,Majalaya,Kabupaten Bandung,6,0.7,-7.04979,107.756702,TRUE
+153,3/24/2023,2023,Citeureup,Dayeuhkolot,Kabupaten Bandung,0.03,0.8,,,TRUE
+154,3/25/2023,2023,Bojongsoang,Bojongsoang,Kabupaten Bandung,0.22,1.1,,,TRUE
+155,4/26/2023,2023,Majalaya,Majalaya,Kabupaten Bandung,18.22,0.8,-7.0508,107.756862,TRUE
+156,4/26/2023,2023,Dayeuhkolot,Dayeuhkolot,Kabupaten Bandung,18.01,1,-6.98137,107.619508,TRUE
+157,4/26/2023,2023,Bojongsoang,Bojongsoang,Kabupaten Bandung,19.56,1.1,-6.98769,107.631778,TRUE
+158,5/1/2023,2023,Majalaya,Majalaya,Kabupaten Bandung,2.37,0.7,-7.05073,107.756906,TRUE
+159,5/1/2023,2023,Bojongsoang,Bojongsoang,Kabupaten Bandung,9.21,0.9,-6.98763,107.631753,TRUE
+160,5/4/2023,2023,Bojongsoang,Bojongsoang,Kabupaten Bandung,6.21,0.9,-6.98889,107.631497,TRUE
+161,5/6/2023,2023,Bojongsoang,Bojongsoang,Kabupaten Bandung,6.01,0.3,-6.98767,107.631744,TRUE
+162,5/7/2023,2023,Panyadap,Solokan Jeruk,Kabupaten Bandung,18.3,0.1,-7.0278,107.771446,TRUE
+163,11/5/2024,2024,Kamasan,Banjaran,Kabupaten Bandung,20.3,0.8,,,TRUE
+164,11/5/2024,2024,Tarajusari,Banjaran,Kabupaten Bandung,20.3,0.6,,,TRUE
+165,11/5/2024,2024,Bojongpulus,Banjaran,Kabupaten Bandung,20.3,2,,,TRUE
+166,11/5/2024,2024,Lebakwangi,Arjasari,Kabupaten Bandung,20.3,0.4,,,TRUE
+167,11/5/2024,2024,Kp. Muara,Banjaran,Kabupaten Bandung,20.3,2,,,TRUE
+168,9/11/2024,2024,Citeureup,Dayeuhkolot,Kabupaten Bandung,15,1.4,,,TRUE
+170,11/11/2024,2024,Sagaracipta,Ciparay,Kabupaten Bandung,15.3,0.4,,,TRUE
+171,11/11/2024,2024,Bojongsoang,Bojongsoang,Kabupaten Bandung,15.31,0.6,,,TRUE
+172,11/11/2024,2024,Karamat Mulya,Soreang,Kabupaten Bandung,15.32,0.4,,,TRUE
+173,11/11/2024,2024,Cingcin,Soreang,Kabupaten Bandung,15.33,0.6,,,TRUE
+174,11/11/2024,2024,Pamekaran,Soreang,Kabupaten Bandung,15.34,0.4,,,TRUE
+175,11/11/2024,2024,Gandasoli,Katapang,Kabupaten Bandung,15.35,0.4,,,TRUE
+176,11/16/2024,2024,Sirnajaya,Gunung Halu,Kabupaten Bandung,14,0.8,,,TRUE
+177,11/17/2024,2024,Arjuna,Cicendo,Kota Bandung,14,0.6,,,TRUE
+178,11/19/2024,2024,Bojongsoang,Bojongsoang,Kabupaten Bandung,0.34,1,,,TRUE
+179,11/21/2024,2024,Panyadap,Solokan Jeruk,Kabupaten Bandung,17,1,,,TRUE
+180,11/20/2024,2024,Dayeuhkolot,Dayeuhkolot,Kabupaten Bandung,13,0.8,,,TRUE
+181,11/22/2024,2024,Andir,Baleendah,Kabupaten Bandung,22.2,0.5,-6.99222,107.62292,TRUE
+182,11/22/2024,2024,Andir,Baleendah,Kabupaten Bandung,23.2,0.7,-6.9909,107.6256,TRUE
+183,11/22/2024,2024,Citeureup,Dayeuhkolot,Kabupaten Bandung,22.24,0.8,-6.982208,107.619237,TRUE
+184,11/22/2024,2024,Dayeuhkolot,Dayeuhkolot,Kabupaten Bandung,0.1,1,-6.987462,107.625103,TRUE
+185,11/22/2024,2024,Citeureup,Dayeuhkolot,Kabupaten Bandung,0.1,1.2,-6.99111,107.629758,TRUE
+186,11/22/2024,2024,Bojongsoang,Bojongsoang,Kabupaten Bandung,23.2,2,-6.990089,107.631232,TRUE
+187,11/22/2024,2024,Mekar Rahayu,Margaasih,Kabupaten Bandung,23,0.6,-6.96467,107.5384,TRUE
+188,11/22/2024,2024,Rancamanyar,Baleendah,Kabupaten Bandung,23.55,0.7,-6.98312,107.60019,TRUE
+189,11/22/2024,2024,Andir,Baleendah,Kabupaten Bandung,5.38,1.5,-6.976994,107.614369,TRUE
+190,11/27/2024,2024,Jatihandap,Mandalajati,Kota Bandung,14.3,0.3,,,TRUE
+191,11/27/2024,2024,Antapani,Antapani,Kota Bandung,17,0.7,-6.913465, 107.668783,TRUE
+192,11/27/2024,2024,Neglasari,Cibeunying kaler,Kota Bandung,16.3,0.5,-6.893611,107.635278,TRUE
+193,11/27/2024,2024,Manjahlega,Buahbatu,Kota Bandung,14.3,0.5,,,TRUE
+194,11/27/2024,2024,Citeureup,Dayeuhkolot,Kabupaten Bandung,16.25,0.6,-6.984358,107.624931,TRUE
+195,1/25/2025,2025,Mekarsari,Baleendah,Kabupaten Bandung,0.1,0.5,-6.995542,107.630668,TRUE
+196,1/25/2025,2025,Sumbersari,Ciparay,Kabupaten Bandung,1,0.5,-6.9914,107.7063,TRUE
+197,1/24/2025,2025,Arjuna,Cicendo,Kota Bandung,22,0.3,-6.911104,107.593274,TRUE
+198,1/24/2025,2025,Sukawarna,Sukajadi,Kota Bandung,21.37,0.5,-6.885888,107.579401,TRUE
+199,2/25/2025,2025,Citeureup,Dayeuhkolot,Kabupaten Bandung,23,0.8,-6.98113,107.630714,TRUE
+200,2/25/2025,2025,Citeureup,Dayeuhkolot,Kabupaten Bandung,17,0.6,-6.982703,107.621068,TRUE
+201,2/25/2025,2025,Bojongasih,Dayeuhkolot,Kabupaten Bandung,9,0.5,-6.985765,107.619642,TRUE
+202,2/25/2025,2025,Lamajang,Dayeuhkolot,Kabupaten Bandung,19.49,1,-6.984416, 107.629040,TRUE
+203,3/8/2025,2025,Bojongasih,Dayeuhkolot,Kabupaten Bandung,20.46,1,-6.985762,107.619816,TRUE
+204,3/7/2025,2025,Babakan Leuwi,Bojongsoang,Kabupaten Bandung,21.04,0.7,-6.989005,107.630924,TRUE
+205,3/7/2025,2025,Bojongsoang,Bojongsoang,Kabupaten Bandung,21.51,0.8,-6.981762,107.631172,TRUE
+206,3/8/2025,2025,Babakan Leuwi,Bojongsoang,Kabupaten Bandung,20.25,1,-6.989005,107.630924,TRUE
+207,3/7/2025,2025,Kulalet,Baleendah,Kabupaten Bandung,20.27,0.6,-6.99728,107.61833,TRUE
+208,3/7/2025,2025,Babakan Sangkuriang,Dayeuhkolot,Kabupaten Bandung,21,1.2,-6.967972,107.617984,TRUE
+209,3/8/2025,2025,Cijagra,Bojongsoang,Kabupaten Bandung,9.29,1,-6.987977,107.631433,TRUE
+210,3/8/2025,2025,Bojongasih,Dayeuhkolot,Kabupaten Bandung,11.06,0.8,-6.985765,107.619642,TRUE
+211,3/8/2025,2025,Bojongsoang,Bojongsoang,Kabupaten Bandung,20.04,0.7,-6.98408,107.63028,TRUE
+212,3/8/2025,2025,Citeureup,Dayeuhkolot,Kabupaten Bandung,19.27,0.6,-6.982703,107.621068,TRUE
+213,3/8/2025,2025,Andir,Baleendah,Kabupaten Bandung,20.07,0.5,-6.99265,107.62375,TRUE
+214,3/8/2025,2025,Rancamanyar,Baleendah,Kabupaten Bandung,22.03,0.8,-6.982797,107.59923,TRUE
+215,3/9/2025,2025,Parunghalang,Baleendah,Kabupaten Bandung,9.3,0.9,-6.97721,107.61444,TRUE
+216,3/9/2025,2025,Dayeuhkolot,Dayeuhkolot,Kabupaten Bandung,5.4,1,-6.988407,107.624653,TRUE
+217,3/9/2025,2025,Citeureup,Dayeuhkolot,Kabupaten Bandung,12.24,1.2,-6.991108,107.629868,TRUE
+218,3/7/2025,2025,Bojongsoang,Bojongsoang,Kabupaten Bandung,20.18,0.5,-6.98981,107.631272,TRUE
+219,3/15/2025,2025,Bojongsoang,Bojongsoang,Kabupaten Bandung,18.32,0.6,-6.984139,107.630097,TRUE
+220,3/15/2025,2025,Cimanggung,Sumedang,Kabupaten Bandung,17.51,0.7,-6.959717,107.823238,TRUE
+221,3/15/2025,2025,Rancaekek Wetan,Rancaekek,Kabupaten Bandung,18.54,0.5,-6.966148,107.812055,TRUE
+222,3/15/2025,2025,Babakan Leuwi,Bojongsoang,Kabupaten Bandung,20.39,1,-6.989005,107.630924,TRUE
+223,3/15/2025,2025,Citeureup,Dayeuhkolot,Kabupaten Bandung,22.49,0.8,-6.98476,107.625013,TRUE
+224,3/15/2025,2025,Andir,Baleendah,Kabupaten Bandung,20.56,0.6,-6.99806,107.62095,TRUE
+225,3/15/2025,2025,Citeureup,Dayeuhkolot,Kabupaten Bandung,21.54,1,-6.982463,107.620894,TRUE
+226,3/15/2025,2025,Dayeuhkolot,Dayeuhkolot,Kabupaten Bandung,22.53,0.8,-6.9901,107.6271,TRUE
+227,3/15/2025,2025,Braga,Sumur,Kota Bandung,17.4,0.5,,,TRUE
+228,3/15/2025,2025,Rancaekek,Rancaekek,Kabupaten Bandung,18.1,0.6,,,TRUE
+229,4/5/2025,2025,Cipadung Kidul,Panyileukan,Kota Bandung,21.31,0.5,-6.936944,107.696547,TRUE
+230,4/5/2025,2025,Cirengot,Sukamulya,Kota Bandung,16.5,0.7,,,TRUE
+232,5/14/2025,2025,Pasigaran,Dayeuhkolot,Kabupaten Bandung,20.3,1,-6.9843,107.6236,TRUE
+233,5/14/2025,2025,Babakan Leuwi,Bojongsoang,Kabupaten Bandung,22,1,-6.989005,107.630924,TRUE
+234,5/14/2025,2025,Cijagra,Bojongsoang,Kabupaten Bandung,22.19,1.1,-6.987977,107.631433,TRUE
+235,5/14/2025,2025,Bojongasih,Dayeuhkolot,Kabupaten Bandung,21.04,0.8,-6.985765,107.619642,TRUE
+236,5/14/2025,2025,Citeureup,Dayeuhkolot,Kabupaten Bandung,20.39,0.7,-6.982463,107.620894,TRUE
+237,5/14/2025,2025,Citeureup,Dayeuhkolot,Kabupaten Bandung,20.39,1,-6.9842,107.6233,TRUE
+238,5/23/2025,2025,Arjuna,Cicendo,Kota Bandung,16.19,0.3,-6.913097,107.594909,TRUE
+239,5/23/2025,2025,Cigondewah Hilir,Margaasih,Kabupaten Bandung,22.1,0.5,-6.9474,107.5566,TRUE
+240,5/23/2025,2025,Citeureup,Dayeuhkolot,Kabupaten Bandung,16.01,0.4,-6.984597,107.623585,TRUE
+241,5/23/2025,2025,Cijagra,Bojongsoang,Kabupaten Bandung,18.41,0.8,-6.987977,107.631433,TRUE
+242,5/23/2025,2025,Bojongasih,Dayeuhkolot,Kabupaten Bandung,19.1,0.5,-6.985765,107.619642,TRUE
+243,5/23/2025,2025,Citeureup,Dayeuhkolot,Kabupaten Bandung,16.51,0.5,-6.982463,107.620894,TRUE
+244,8/12/2025,2025,Bojongsoang,Bojongsoang,Kabupaten Bandung,11.52,0.3,-6.98981,107.631272,TRUE
+245,8/13/2025,2025,Bojongasih,Dayeuhkolot,Kabupaten Bandung,8.41,0.3,-6.985765,107.619642,TRUE
+246,8/14/2025,2025,Citeureup,Dayeuhkolot,Kabupaten Bandung,7.12,0.6,-6.982463,107.620894,TRUE
+248,10/23/2025,2025,Babakan Leuwi,Bojongsoang,Kabupaten Bandung,21.2,0.8,-6.989005,107.630924,TRUE
+249,10/23/2025,2025,Bojongasih,Dayeuhkolot,Kabupaten Bandung,21.14,0.7,-6.985765,107.619642,TRUE
+250,10/23/2025,2025,Citeureup,Dayeuhkolot,Kabupaten Bandung,18.09,0.8,-6.982463,107.620894,TRUE
+251,10/24/2025,2025,Mekarsari,Baleendah,Kabupaten Bandung,0.35,0.7,-7.008971,107.637524,TRUE
+254,10/31/2025,2025,Mangungharga,Ciparay,Kabupaten Bandung,17.5,1,-7.034714,107.717893,TRUE
+255,10/31/2025,2025,Dayeuhkolot,Dayeuhkolot,Kabupaten Bandung,23.3,0.8,-6.9901,107.6271,TRUE
+256,10/31/2025,2025,Cijagra,Bojongsoang,Kabupaten Bandung,22.35,1,-6.987977,107.631433,TRUE
+257,10/31/2025,2025,Babakan Leuwi,Bojongsoang,Kabupaten Bandung,23.32,0.8,-6.989005,107.630924,TRUE
+258,10/31/2025,2025,Bojongasih,Dayeuhkolot,Kabupaten Bandung,23.21,0.7,-6.985765,107.619642,TRUE
+259,10/31/2025,2025,Babakan Sangkuriang,Dayeuhkolot,Kabupaten Bandung,21.26,0.6,-6.967972,107.617984,TRUE
+260,10/31/2025,2025,Citeureup,Dayeuhkolot,Kabupaten Bandung,23.42,0.8,-6.982463,107.620894,TRUE
+261,10/31/2025,2025,Mekarsari,Baleendah,Kabupaten Bandung,23.46,0.7,-7.008971,107.637524,TRUE
+262,11/11/2025,2025,Nanjungmekar,Rancaekek,Kabupaten Bandung,22,0.8,,,TRUE
+263,11/22/2025,2025,Margaasih,Margaasih,Kabupaten Bandung,19,1.5,,,TRUE
+264,12/1/2025,2025,Citeureup,Dayeuhkolot,Kabupaten Bandung,18.3,0.5,,,TRUE
+265,12/4/2025,2025,Andir,Baleendah,Kabupaten Bandung,18.3,0.8,"  6°59'15.77""S","107°37'7.29""E",TRUE
+266,12/4/2025,2025,Dayeuhkolot,Dayeuhkolot,Kabupaten Bandung,18.3,1,"  6°59'28.65""S","107°37'25.08""E",TRUE
+267,12/4/2025,2025,Citeureup,Dayeuhkolot,Kabupaten Bandung,18.3,1.2,"  6°59'7.72""S","107°37'9.05""E",TRUE
+268,12/4/2025,2025,Mekar rahayu,Margaasih,Kabupaten Bandung,18.3,0.8,"  6°57'56.12""S","107°32'14.10""E",TRUE
+269,12/4/2025,2025,Rancamanyar,Baleendah,Kabupaten Bandung,19,0.5,"  6°58'59.67""S","107°36'0.11""E",TRUE
+270,12/4/2025,2025,Baleendah,Baleendah,Kabupaten Bandung,18,1.5,"  6°59'36.39""S","107°37'21.64""E",TRUE
+271,12/5/2025,2025,Wargaluyu,Arjasari,Kabupaten Bandung,17.3,,,,TRUE
+272,12/11/2025,2025,Tarajusari,Banjaran,Kabupaten Bandung,18.35,0.7,"  7° 2'5.09""S","107°35'26.10""E",TRUE
+273,12/26/2025,2025,Tarajusari,Banjaran,Kabupaten Bandung,14,0.7,"  7° 2'5.09""S","107°35'26.10""E",TRUE
+275,2/11/2026,2026,Bojong,Majalaya,Kabupaten Bandung,23.45,1,"  7° 2'6.93""S","107°46'28.43""E",TRUE
+276,3/11/2026,2026,Bojong,Solokan Jeruk,Kabupaten Bandung,18.25,1,"  7° 1'41.47""S","107°46'19.10""E",TRUE
+277,4/2/2026,2026,Cibadak,Astana Anyar,Kota Bandung,13,0.5,"  6°55'22.70""S","107°35'45.46""E",TRUE
+278,4/2/2026,2026,Soreang,Soreang,Kabupaten Bandung,15,0.5,"  7° 2'1.50""S","107°32'41.21""E",TRUE
+279,4/3/2026,2026,Mekar Rahayu,Margaasih,Kabupaten Bandung,15,1,"  6°58'38.77""S","107°33'38.01""E",TRUE
+280,4/3/2026,2026,Sayati,Margahayu,Kabupaten Bandung,15,0.8,"  6°58'23.14""S","107°34'21.68""E",TRUE
+281,4/3/2026,2026,Kebo Lega,Bojongloa Kidul,Kota Bandung,15,0.6,"  6°56'34.17""S","107°35'29.30""E",TRUE
+282,4/3/2026,2026,Cibaduyut Kidul,Bojongloa Kidul,Kota Bandung,15,0.8,"  6°57'45.47""S","107°35'36.44""E",TRUE
+283,4/3/2026,2026,Babakan,Babakan Ciparay,Kota Bandung,15,0.7,"  6°55'49.07""S","107°34'33.75""E",TRUE
+284,4/7/2026,2026,Majalaya,Majalaya,Kabupaten Bandung,23.3,1,"  7° 3'2.65""S","107°45'25.18""E",TRUE
+285,4/10/2026,2026,Bojongsoang,Bojongsoang,Kabupaten Bandung,16,1.5,"  6°59'17.96""S","107°37'55.22""E",TRUE
+286,4/10/2026,2026,Tarajusari,Banjaran,Kabupaten Bandung,16.3,1,"  7° 2'5.09""S","107°35'26.10""E",TRUE
+287,4/10/2026,2026,Citeureup,Dayeuhkolot,Kabupaten Bandung,18,0.8,-6.982463,107.620894,TRUE
+288,4/10/2026,2026,Bojongsoang,Bojongsoang,Kabupaten Bandung,16,0.5,"  6°59'44.02""S","107°37'50.70""E",TRUE
+289,4/11/2026,2026,Citeureup,Dayeuhkolot,Kabupaten Bandung,17,0.8,"  6°58'50.67""S","107°37'48.36""E",TRUE
+290,4/11/2026,2026,Tegal luar,Bojongsoang,Kabupaten Bandung,23.3,0.8,"  6°59'5.68""S","107°42'4.56""E",TRUE
+291,4/11/2026,2026,Bojong,Solokan Jeruk,Kabupaten Bandung,19.3,0.4,"  7° 1'37.97""S","107°46'15.39""E",TRUE
+292,4/14/2026,2026,Bojong,Solokan Jeruk,Kabupaten Bandung,16,0.7,"  7° 2'11.31""S","107°46'29.57""E",TRUE
